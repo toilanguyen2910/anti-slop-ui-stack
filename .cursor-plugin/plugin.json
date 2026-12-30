@@ -1,0 +1,19 @@
+{
+  "name": "anti-slop-ui-stack",
+  "description": "Unified anti-slop UI design, interaction-library selection, motion craft, and deterministic audit skill distilled from 24 open-source frontend repositories.",
+  "version": "1.0.0",
+  "author": {
+    "name": "toilanguyen2910",
+    "url": "https://github.com/toilanguyen2910"
+  },
+  "homepage": "https://github.com/toilanguyen2910/anti-slop-ui-stack",
+  "repository": "https://github.com/toilanguyen2910/anti-slop-ui-stack",
+  "license": "MIT",
+  "keywords": [
+    "anti-slop",
+    "ui-design",
+    "ux",
+    "frontend",
+    "motion"
+  ]
+}

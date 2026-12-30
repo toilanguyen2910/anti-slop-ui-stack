@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "anti-slop-ui-stack",
+  "owner": {
+    "name": "toilanguyen2910",
+    "url": "https://github.com/toilanguyen2910"
+  },
+  "description": "Install Anti-Slop UI Stack as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "anti-slop-ui-stack",
+      "source": "./",
+      "description": "Unified anti-slop UI design, interaction-library selection, motion craft, and deterministic audit skill distilled from 24 open-source frontend repositories.",
+      "license": "MIT",
+      "keywords": [
+        "anti-slop",
+        "ui-design",
+        "ux",
+        "frontend",
+        "motion"
+      ]
+    }
+  ]
+}
